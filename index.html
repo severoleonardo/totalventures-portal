@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grupo Total Ventures</title>
+  <meta name="description" content="Portal institucional do Grupo Total Ventures. Acesse os sites oficiais da Total Andaimes e do CADH Online.">
+  <meta name="theme-color" content="#002d70">
+  <link rel="canonical" href="https://totalventures.com.br/">
+
+  <!-- Metadados Open Graph para compartilhamento em redes sociais e WhatsApp -->
+  <meta property="og:title" content="Grupo Total Ventures">
+  <meta property="og:description" content="Conheça e acesse as empresas do Grupo Total Ventures: Total Andaimes e CADH Online.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://totalventures.com.br/">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Adicionar favicon oficial aqui quando a identidade visual for entregue -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#empresas">Pular para as empresas do grupo</a>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <h1 class="brand-heading">
+        <img
+          class="brand-logo"
+          src="assets/total-ventures-logo.svg"
+          alt="Total Ventures"
+          width="340"
+          height="44"
+        >
+      </h1>
+      <p class="brand-tagline">
+        Selecione uma das empresas do grupo para acessar o portal oficial.
+      </p>
+    </header>
+
+    <main id="empresas" class="site-main">
+      <section class="companies-section" aria-labelledby="empresas-titulo">
+        <h2 id="empresas-titulo" class="sr-only">Empresas do Grupo Total Ventures</h2>
+
+        <ul class="companies-grid">
+          <li class="company-item">
+            <a
+              class="company-card"
+              href="https://www.totalandaimes.com.br/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Acessar o site oficial da Total Andaimes (abre em nova aba)"
+            >
+              <!-- Logo branca com fundo transparente: contraste nativo sobre superfície escura -->
+              <div class="logo-stage logo-stage--dark">
+                <img
+                  class="company-logo"
+                  src="assets/total-andaimes-logo.png"
+                  alt="Logomarca da Total Andaimes"
+                  width="157"
+                  height="75"
+                  decoding="async"
+                >
+              </div>
+            </a>
+          </li>
+
+          <li class="company-item">
+            <a
+              class="company-card"
+              href="https://cadhonline.com.br/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Acessar o site oficial do CADH Online (abre em nova aba)"
+            >
+              <!-- Logo azul-marinho sobre fundo branco opaco: palco claro preserva leitura e contraste -->
+              <div class="logo-stage logo-stage--light">
+                <img
+                  class="company-logo"
+                  src="assets/cadhonline-logo.webp"
+                  alt="Logomarca do CADH Online — Centro de Avaliação e Desenvolvimento Humano"
+                  width="108"
+                  height="53"
+                  decoding="async"
+                >
+              </div>
+            </a>
+          </li>
+
+          <!--
+            Modelo para adicionar uma nova empresa do grupo no futuro:
+            Duplique um bloco <li class="company-item"> acima, escolha
+            "logo-stage--dark" (para logo clara/transparente) ou
+            "logo-stage--light" (para logo escura ou com fundo branco),
+            e o CSS Grid se ajustará automaticamente.
+          -->
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Grupo Total Ventures. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+</body>
+</html>

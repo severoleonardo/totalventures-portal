@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Total Ventures — Versão 2 (Referência Minimalista)</title>
+  <meta name="description" content="Portal institucional do Grupo Total Ventures. Conheça as marcas do grupo: Total Andaimes e CADH Online.">
+  <meta name="theme-color" content="#002d70">
+  <link rel="canonical" href="https://totalventures.com.br/">
+
+  <!-- Metadados Open Graph -->
+  <meta property="og:title" content="Total Ventures">
+  <meta property="og:description" content="Conheça as marcas do Grupo Total Ventures: Total Andaimes e CADH Online.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://totalventures.com.br/">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Adicionar favicon oficial aqui quando a identidade visual for entregue -->
+  <link rel="stylesheet" href="styles-v2.css">
+</head>
+<body>
+  <a class="skip-link" href="#marcas">Pular para as marcas do grupo</a>
+
+  <div class="page-wrapper">
+    <header class="top-nav">
+      <div class="top-nav__inner">
+        <!-- Substituir o wordmark abaixo por <img src="assets/total-ventures-logo-white.svg" alt="Total Ventures"> quando receber a logo oficial -->
+        <a class="top-nav__brand" href="#marcas" aria-label="Total Ventures — Início">
+          <span class="top-nav__wordmark">TOTAL VENTURES</span>
+        </a>
+
+        <nav class="top-nav__menu" aria-label="Navegação principal">
+          <a class="top-nav__link" href="#marcas" aria-current="page">Marcas</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="marcas" class="brands-stage">
+      <h1 class="sr-only">Marcas do Grupo Total Ventures</h1>
+
+      <ul class="brands-grid">
+        <li class="brands-grid__item">
+          <a
+            class="brand-link"
+            href="https://www.totalandaimes.com.br/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Acessar o site oficial da Total Andaimes (abre em nova aba)"
+          >
+            <!-- Simulação tipográfica provisória (substituir pela logo branca em SVG quando disponível) -->
+            <span class="wordmark wordmark--total-andaimes" aria-hidden="true">
+              <span class="wordmark__primary">TOTAL</span>
+              <span class="wordmark__secondary">ANDAIMES</span>
+            </span>
+          </a>
+        </li>
+
+        <li class="brands-grid__item">
+          <a
+            class="brand-link"
+            href="https://cadhonline.com.br/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Acessar o site oficial do CADH Online (abre em nova aba)"
+          >
+            <!-- Simulação tipográfica provisória (substituir pela logo branca em SVG quando disponível) -->
+            <span class="wordmark wordmark--cadh" aria-hidden="true">
+              <span class="wordmark__primary">CADH</span>
+              <span class="wordmark__secondary">ONLINE</span>
+            </span>
+          </a>
+        </li>
+
+        <!--
+          Para escalar para mais marcas (ex.: 4, 6 ou 12 marcas como na referência):
+          basta duplicar um <li class="brands-grid__item"> acima.
+          O grid se adapta automaticamente mantendo alinhamento e respiro visual.
+        -->
+      </ul>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Total Ventures. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+</body>
+</html>
