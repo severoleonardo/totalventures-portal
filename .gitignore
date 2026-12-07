@@ -21,8 +21,12 @@ desktop.ini
 # Fontes brutas duplicadas (usar apenas assets/ no site)
 logomarcas/
 
-# Documentação interna e governança (manter fora do repo público neste estágio)
+# Documentação interna, regras locais e governança (manter fora do repo temporário de validação de DNS)
+GEMINI.md
+AGENTS.md
 DEBITOS-TECNICOS.md
 DEPLOY.md
 GUIA-GITHUB-PAGES.md
 MAPA-DE-ATIVOS.md
+MIGRACAO-REPOSITORIO.md
+governanca-ti/
